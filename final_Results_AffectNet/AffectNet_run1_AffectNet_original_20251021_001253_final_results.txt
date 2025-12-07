@@ -1,0 +1,34 @@
+************************
+************************************************************************** Zero-shot Prompt Type:  Class Name
+******************** Static FER Zero-shot Performance ********************
+************************* AffectNet_original
+Prompt Type Detected: Class Name
+UAR/WAR: 24.31/24.31
+
+Present classes: ['Surprise', 'Fear', 'Disgust', 'Happy', 'Sad', 'Anger', 'Neutral']
+Confusion Matrix PNG: E:\LLM FYP\Exp-CLIP-main\final_Results_AffectNet\AffectNet_run1_AffectNet_original_20251021_001253_confusion_matrix.png
+Predictions CSV: E:\LLM FYP\Exp-CLIP-main\final_Results_AffectNet\AffectNet_run1_AffectNet_original_20251021_001253_predictions.csv
+
+Confusion Matrix (text):
+10 21 180 46 59 71 113
+26 10 304 11 57 58 34
+109 55 154 14 92 9 67
+5 1 35 161 7 12 279
+41 17 95 8 283 2 54
+121 45 156 8 91 5 74
+34 14 107 5 107 5 228
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Surprise       0.03      0.02      0.02       500
+        Fear       0.06      0.02      0.03       500
+     Disgust       0.15      0.31      0.20       500
+       Happy       0.64      0.32      0.43       500
+         Sad       0.41      0.57      0.47       500
+       Anger       0.03      0.01      0.02       500
+     Neutral       0.27      0.46      0.34       500
+
+    accuracy                           0.24      3500
+   macro avg       0.23      0.24      0.22      3500
+weighted avg       0.23      0.24      0.22      3500

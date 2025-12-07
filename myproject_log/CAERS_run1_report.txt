@@ -1,0 +1,16 @@
+WAR: 37.31%
+UAR: 24.99%
+
+              precision    recall  f1-score   support
+
+       Anger       0.16      0.16      0.16      1619
+     Disgust       0.00      0.01      0.00       355
+        Fear       0.06      0.32      0.11       877
+       Happy       0.92      0.57      0.70      5957
+     Neutral       0.40      0.57      0.47      2460
+         Sad       0.00      0.00      0.00       867
+    Surprise       0.27      0.12      0.17      3204
+
+    accuracy                           0.37     15339
+   macro avg       0.26      0.25      0.23     15339
+weighted avg       0.50      0.37      0.41     15339

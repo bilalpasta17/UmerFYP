@@ -1,0 +1,16 @@
+# Ignore dataset
+datasets/
+
+# Ignore checkpoints
+checkpoint/
+myproject_checkpoint/
+
+# Ignore large files
+*.pth
+*.pt
+
+# Ignore cache
+__pycache__/
+*.log
+*.png
+huggingface_cache/

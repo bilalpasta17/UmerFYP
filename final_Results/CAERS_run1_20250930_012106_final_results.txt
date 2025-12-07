@@ -1,0 +1,28 @@
+WAR (accuracy): 37.60%
+UAR (balanced accuracy): 34.47%
+Confusion Matrix PNG: ./final_Results\CAERS_run1_20250930_012106_confusion_matrix.png
+Predictions CSV: ./final_Results\CAERS_run1_20250930_012106_predictions.csv
+
+Confusion Matrix (text):
+98 316 156 68 36 698 247
+7 119 7 31 3 144 44
+12 32 181 19 0 465 168
+1333 203 190 3101 16 562 552
+37 97 58 102 1 720 1445
+13 51 35 48 1 692 27
+288 114 450 26 1 749 1576
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Surprise       0.05      0.06      0.06      1619
+        Fear       0.13      0.34      0.18       355
+     Disgust       0.17      0.21      0.19       877
+       Happy       0.91      0.52      0.66      5957
+         Sad       0.02      0.00      0.00      2460
+       Anger       0.17      0.80      0.28       867
+     Neutral       0.39      0.49      0.43      3204
+
+    accuracy                           0.38     15339
+   macro avg       0.26      0.34      0.26     15339
+weighted avg       0.47      0.38      0.39     15339

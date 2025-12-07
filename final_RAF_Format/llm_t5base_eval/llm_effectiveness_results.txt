@@ -1,0 +1,8 @@
+==== CLIP-only baseline ====
+WAR: 9.79%
+UAR: 13.42%
+
+==== CLIP + LLM (T5) ====
+WAR: 12.99%
+UAR: 13.09%
+

@@ -1,0 +1,18 @@
+(expclip) E:\LLM FYP\Exp-CLIP-main>python train_caers.py
+E:\LLM FYP\Exp-CLIP-main\models\clip\clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging
+🚀 Starting training on CAERS for 10 epochs...
+
+Epoch 1/5: 100%|██████████████████████████████████████████████████████████████████████████████████| 3063/3063 [27:35<00:00,  1.85it/s, acc=37.4, loss=1.45]
+Epoch 1 Completed | Acc = 37.45%
+Epoch 2/5: 100%|███████████████████████████████████████████████████████████████████████████████████| 3063/3063 [22:56<00:00,  2.22it/s, acc=41.2, loss=1.9]
+Epoch 2 Completed | Acc = 41.21%
+Epoch 3/5: 100%|██████████████████████████████████████████████████████████████████████████████████| 3063/3063 [23:10<00:00,  2.20it/s, acc=42.6, loss=1.22]
+Epoch 3 Completed | Acc = 42.60%
+Epoch 4/5: 100%|██████████████████████████████████████████████████████████████████████████████████| 3063/3063 [22:36<00:00,  2.26it/s, acc=43.4, loss=1.31]
+Epoch 4 Completed | Acc = 43.40%
+Epoch 5/5: 100%|████████████████████████████████████████████████████████████████████████████████████| 3063/3063 [22:30<00:00,  2.27it/s, acc=44, loss=1.45]
+Epoch 5 Completed | Acc = 44.02%
+
+🎉 Training complete!
+Model saved to: E:\LLM
